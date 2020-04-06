@@ -8,3 +8,5 @@ Useremo ancora per questa volta il database di prova [Chinook Database](https://
 ![](https://cdn.sqlitetutorial.net/wp-content/uploads/2015/11/sqlite-sample-database-color.jpg)
 
 
+
+
