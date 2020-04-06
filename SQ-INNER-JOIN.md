@@ -1,4 +1,4 @@
-# Comando Inner Join.
+# Comando SQ-Inner-Join.
 
 La query:
 
