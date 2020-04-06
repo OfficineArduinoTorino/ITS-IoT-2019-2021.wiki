@@ -7,7 +7,7 @@ Useremo ancora per questa volta il database di prova [Chinook Database](https://
 
 Partite ed usate come FLow di esempio quello alla slide 19 del [Documento condiviso](https://docs.google.com/presentation/d/1GUsTC3KX0XQWJwTXbGSkv77btxqk9KHbiMvU6rcu8VE/edit#slide=id.g52d97472da_12_0)
 
-Ogni stuendente é chiamato a realizzare una nuova pagina, che avra come nome SQ-<nome-della-funzione>.
+Ogni stuendente é chiamato a realizzare una nuova pagina, che avra come nome SQ-**nome-della-funzione**.
 Ogni pagina avrà:
 * screenshot del flow usato  
 * flow indentato in json  
