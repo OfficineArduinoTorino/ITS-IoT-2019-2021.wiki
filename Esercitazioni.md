@@ -9,9 +9,9 @@ Partite ed usate come FLow di esempio quello alla slide 19 del [Documento condiv
 
 Ogni studente é chiamato a realizzare una nuova pagina, che avra come nome SQ-**nome-della-funzione**.
 Ogni pagina avrà:
-* screenshot del flow usato  
+* screenshot del flow usato (caricate lo screenshot in [/img](https://github.com/OfficineArduinoTorino/ITS-IoT-2019-2021/tree/master/img)  
 * flow indentato in json  
-* usate il più possibile la dashabord come input da utente  
+* usate il più possibile la dashaboard come input da utente  
 * commenti  
 
 Importante: Usate come nome dashboard il nome della funzione che stiamo usando
