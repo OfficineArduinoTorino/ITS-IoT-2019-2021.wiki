@@ -4,4 +4,4 @@ Questa Wiki usa il [**Markdown**](https://github.com/adam-p/markdown-here/wiki/M
 
 L'idea é testare le nostre competenze sui sistemi di revisioning, di documentazione, e di lavoro di gruppo.
 
-* Esercitazioni
+* [Esercitazioni](https://github.com/OfficineArduinoTorino/ITS-IoT-2019-2021/wiki/Esercitazioni)
