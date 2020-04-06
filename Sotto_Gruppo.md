@@ -1,1 +1,0 @@
-Sotto_Gruppo
