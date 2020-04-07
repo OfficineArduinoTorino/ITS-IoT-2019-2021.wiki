@@ -2,6 +2,8 @@ Il comando **BETWEEN**.
 
 Il flow prende 2 decimali in input e restituisce i campi della tabella "invoices" con il valore "total" incluso tra i due valori forniti in input.
 
+Query: SELECT InvoiceId, BillingAddress, Total FROM invoices WHERE Total BETWEEN " + msg.payload.v1 + " and " + msg.payload.v2 + " ORDER BY Total
+
 Il flow:
 
 [
