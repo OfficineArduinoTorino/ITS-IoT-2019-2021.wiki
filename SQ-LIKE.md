@@ -18,7 +18,7 @@ Ad esempio cercando la parola "wild" otteniamo il segente risultato: <br>
 
 ***
 Codice Flow:<br>
-`[
+[
    {
       "id":"af955dad.5063d",
       "type":"tab",
@@ -205,4 +205,4 @@ Codice Flow:<br>
       "disabled":false,
       "hidden":false
    }
-]`
+]
