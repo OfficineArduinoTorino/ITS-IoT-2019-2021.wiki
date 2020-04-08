@@ -1,1 +1,1 @@
-![ITS-ICT](https://lh3.googleusercontent.com/proxy/uDCfIkqp8wRkEhjJUxE0Gois24uIe4Ga7dlcdpkFTJLPxV1gRQ6DPLVs7t2mQlFrHTCz4dmcYqDMLTDw0ElalSybwSm1yC58b1Ytn50x9xiuHgo_u73JuER47U1UwLUcmaU)
+![ITS-ICT](https://raw.githubusercontent.com/OfficineArduinoTorino/ITS-IoT-2019-2021/master/img/w_footer.png)
