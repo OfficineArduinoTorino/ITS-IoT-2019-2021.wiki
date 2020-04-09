@@ -1,4 +1,4 @@
-# Comando SQ-Inner-Join.
+# Comando SQL InnerJoin.
 
 La query:
 
