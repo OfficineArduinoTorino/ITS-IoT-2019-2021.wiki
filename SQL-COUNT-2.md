@@ -10,7 +10,7 @@ Si comporta in base agli argomenti passati e all'opzione ALL o DISTINCT specific
 _ALL:_ Conta tutti i valori non nulli inclusi i duplicati, viene utilizzata come funzione predefinita di **COUNT** <br>
 _DISTINCT:_ Conta tutti i valori univoci e non nulli quando viene esplecitato. 
 
-**ESEMPIO NODE-RED**
+**ESEMPIO NODE-RED** <br>
 **QUERY**: "SELECT albumid, COUNT (*) FROM tracks GROUP BY albumid HAVING COUNT(*) > 25 ORDER BY COUNT(*) DESC;"
 
 
