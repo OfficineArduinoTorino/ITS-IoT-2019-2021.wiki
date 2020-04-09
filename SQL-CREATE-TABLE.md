@@ -1,6 +1,9 @@
-Ho provato a fare la Create Table prima usando diversi text input e diversi dropdown, ma non sono riuscito a trovare un modo per passare il tutto al click di un bottone, anche se credo che fosse comunque sbagliato il metodo che avevo pensato. Ho dunque trovato molto semplice utilizzare i form della Dashboard, con cui è stato semplicissimo. Il problema è che il modo non è affatto bello in quanto l'utente deve sapere che i tipi di dati devono essere INTEGER, TEXT eccetera.
+Ho provato a fare la Create Table prima usando diversi text input e diversi dropdown, ma non sono riuscito a trovare un modo per passare il tutto al click di un bottone, anche se credo che fosse comunque sbagliato il metodo che avevo pensato. Ho dunque trovato molto semplice utilizzare i form della Dashboard, con cui è stato semplicissimo. Il problema è che il modo da me usato non è affatto bello in quanto l'utente deve sapere che i tipi di dati devono essere INTEGER, TEXT eccetera.
+
+[Documentazione ufficiale SQLite](https://www.sqlitetutorial.net/sqlite-tutorial/sqlite-create-table/)
 
 Ecco il mio tentativo di esecuzione dell'esercizio e uno screen del flow:
+
 
 ![CreateTableIMG](https://github.com/OfficineArduinoTorino/ITS-IoT-2019-2021/blob/master/img/createtable.png)
 
