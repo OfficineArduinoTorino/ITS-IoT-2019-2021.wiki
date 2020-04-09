@@ -9,7 +9,7 @@ Questa è la query:
 Ho dovuto usare gli alias (c1 e c2) per distinguere le due occorrenze della tabella.
 
 ## L'output visualizzato è il seguente:
-![](https://github.com/OfficineArduinoTorino/ITS-IoT-2019-2021/blob/master/img/Fusco_SELFJOIN_output.png)
+![](https://github.com/OfficineArduinoTorino/ITS-IoT-2019-2021/blob/master/img/Fusco_SELFJOIN_o.png)
 ## Il nodo è il seguente:
 ![](https://github.com/OfficineArduinoTorino/ITS-IoT-2019-2021/blob/master/img/Fusco_SELFJOIN_node.png)
 
