@@ -4,7 +4,10 @@ La **self-join** è un tipo speciale della normale join che consente di congiung
 Nel mio esempio ho usato la tabella **Customers** e il mio obiettivo era estrarre tutti i dipendenti di ogni città, il tutto ordinato per quest'ultima.
 
 Questa è la query: 
-**SELECT c1.City, c1.FirstName || ' ' || c1.Lastname AS FirstName FROM customers c1 INNER JOIN customers c2 ON c2.City = c1.City ORDER BY c1.City**
+
+**SELECT c1.City, c1.FirstName || ' ' || c1.Lastname AS FirstName FROM customers c1 INNER JOIN customers c2 ON c2.City = c1.City WHERE c1.City = '" + msg.payload.CITTAINPUT +"' ORDER BY c1.City**
+
+**msg.payload.CITTAINPUT** è il valore passato dalla tendina nella dashboard con il nome della città
 
 Ho dovuto usare gli alias (c1 e c2) per distinguere le due occorrenze della tabella.
 
