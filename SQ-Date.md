@@ -1,6 +1,10 @@
 Permette di creare un utente a cui viene associato una data di iscrizione
 poi permette di cercare gli utenti per data di iscrizione
 
+
+https://www.sqlitetutorial.net/sqlite-date/
+
+
 ##flow 
 ![](https://github.com/OfficineArduinoTorino/ITS-IoT-2019-2021/blob/master/img/1.PNG?raw=true)
 
