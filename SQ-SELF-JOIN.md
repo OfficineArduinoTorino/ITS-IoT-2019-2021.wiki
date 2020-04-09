@@ -5,4 +5,5 @@ Nel mio esempio ho usato la tabella **Customers** e il mio obiettivo era estrarr
 
 ## L'output visualizzato è il seguente:
 ![](img/Fusco_SELFJOIN_output.png)
-## Il nodo è il seguente
+## Il nodo è il seguente:
+![](img/Fusco_SELFJOIN_node.png)
