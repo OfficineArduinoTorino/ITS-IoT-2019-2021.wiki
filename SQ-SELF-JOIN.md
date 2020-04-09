@@ -5,6 +5,7 @@ Nel mio esempio ho usato la tabella **Customers** e il mio obiettivo era estrarr
 
 Questa è la query: 
 **SELECT c1.City, c1.FirstName || ' ' || c1.Lastname AS FirstName FROM customers c1 INNER JOIN customers c2 ON c2.City = c1.City ORDER BY c1.City**
+
 Ho dovuto usare gli alias (c1 e c2) per distinguere le due occorrenze della tabella.
 
 ## L'output visualizzato è il seguente:
