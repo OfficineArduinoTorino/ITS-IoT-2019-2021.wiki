@@ -11,6 +11,8 @@ _ALL:_ Conta tutti i valori non nulli inclusi i duplicati, viene utilizzata come
 _DISTINCT:_ Conta tutti i valori univoci e non nulli quando viene esplecitato. 
 
 **ESEMPIO NODE-RED** <br>
+![](img/morritti count.PNG)
+
 **QUERY**: "SELECT albumid, COUNT (*) FROM tracks GROUP BY albumid HAVING COUNT(*) > 25 ORDER BY COUNT(*) DESC;"
 
 
