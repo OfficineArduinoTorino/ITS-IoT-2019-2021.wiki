@@ -1,4 +1,4 @@
-L'operatore **LIKE** viene utilizzato nella clausola **WHERE** per cercare uno specifico "pattern" in una colonna,
+L'operatore **[LIKE](https://www.w3schools.com/sql/sql_like.asp)** viene utilizzato nella clausola **WHERE** per cercare uno specifico "pattern" in una colonna,
 ad esempio : <br>
  _"WHERE Name LIKE '%Luca%' "_ troverà tutte le righe contenenti "Luca" in qualsiasi posizione.
 
