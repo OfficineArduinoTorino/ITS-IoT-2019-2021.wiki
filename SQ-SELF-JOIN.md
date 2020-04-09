@@ -3,6 +3,10 @@ La **self-join** è un tipo speciale della normale join che consente di congiung
 
 Nel mio esempio ho usato la tabella **Customers** e il mio obiettivo era estrarre tutti i dipendenti di ogni città, il tutto ordinato per quest'ultima.
 
+Questa è la query: 
+**SELECT c1.City, c1.FirstName || ' ' || c1.Lastname AS FirstName FROM customers c1 INNER JOIN customers c2 ON c2.City = c1.City ORDER BY c1.City**
+Ho dovuto usare gli alias (c1 e c2) per distinguere le due occorrenze della tabella.
+
 ## L'output visualizzato è il seguente:
 ![](https://github.com/OfficineArduinoTorino/ITS-IoT-2019-2021/blob/master/img/Fusco_SELFJOIN_output.png)
 ## Il nodo è il seguente:
