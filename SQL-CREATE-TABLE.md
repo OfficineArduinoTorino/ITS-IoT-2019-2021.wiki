@@ -1,6 +1,6 @@
 # A cosa serve?
 
-## La Create Table prende in input il nome della tabella, i nomi dei vari campi e il tipo di questi, per inserire una nuova tabella all'interno del Database. Basta semplicemente riempire tutti i campi del form correttamente e cliccare su crea tabella (per ora nel form brutto), e se non esiste una tabella con quel nome, verra` creata.
+###  La Create Table prende in input il nome della tabella, i nomi dei vari campi e il tipo di questi, per inserire una nuova tabella all'interno del Database. Basta semplicemente riempire tutti i campi del form correttamente e cliccare su crea tabella (per ora nel form brutto), e se non esiste una tabella con quel nome, verra` creata.
 
 # Problematiche
 
