@@ -1,3 +1,9 @@
+# A cosa serve?
+
+## La Create Table prende in input il nome della tabella, i nomi dei vari campi e il tipo di questi, per inserire una nuova tabella all'interno del Database. Basta semplicemente riempire tutti i campi del form correttamente e cliccare su crea tabella (per ora nel form brutto), e se non esiste una tabella con quel nome, verra` creata.
+
+# Problematiche
+
 Ho provato a fare la Create Table prima usando diversi text input e diversi dropdown, ma non sono riuscito a trovare un modo per passare il tutto al click di un bottone, anche se credo che fosse comunque sbagliato il metodo che avevo pensato. Ho dunque trovato molto semplice utilizzare i form della Dashboard, con cui è stato semplicissimo. Il problema è che il modo da me usato non è affatto bello in quanto l'utente deve sapere che i tipi di dati devono essere INTEGER, TEXT eccetera.
 
 [Documentazione ufficiale SQLite](https://www.sqlitetutorial.net/sqlite-tutorial/sqlite-create-table/)
