@@ -8,7 +8,7 @@ Ho provato a fare la Create Table prima usando diversi text input e diversi drop
 
 [Documentazione ufficiale SQLite](https://www.sqlitetutorial.net/sqlite-tutorial/sqlite-create-table/)
 
-Ecco il mio tentativo di esecuzione dell'esercizio e uno screen del flow:
+# Ecco il mio tentativo di esecuzione dell'esercizio e uno screen del flow:
 
 
 ![CreateTableIMG](https://github.com/OfficineArduinoTorino/ITS-IoT-2019-2021/blob/master/img/createtable.png)
