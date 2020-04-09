@@ -1,6 +1,6 @@
 L'operatore Delete si occupa di cancellare dati o parti di dati di una tabella tramite la clausola where. In caso di omissione della clausola verranno eliminate tutte le righe della tabella
 
-La query: "DELETE FROM Customers" + "Where City = London"
+Query: "DELETE FROM Customers" + "Where City = London"
 
 <a href="https://ibb.co/8mR5HRg"><img src="https://i.ibb.co/RgM0qMT/Cattura.png" alt="Cattura" border="0"></a>
 
