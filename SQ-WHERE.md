@@ -1,4 +1,4 @@
-![](file:///C:/Users/sieli/Documents/sq.jpg)
+file:///C:/Users/sieli/Documents/sq.jpg
 
 
 
