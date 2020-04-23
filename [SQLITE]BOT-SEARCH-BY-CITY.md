@@ -12,8 +12,7 @@ Su telegram il funzionamento sarà il seguente:
 La query in questo esercizio è la seguente: 
 
 **SELECT FirstName || ' ' || LastName AS FullName, City FROM customers WHERE City = _inputUtente_ GROUP BY FullName**
-
-Dove _inputUtente_ è il msg.payload.content, ovvero la stringa scrittà dall'utente alla richiesta del nome della città da cercare.
+dove _inputUtente_ è il msg.payload.content, ovvero la stringa scritta dall'utente alla richiesta del nome della città da cercare.
 
 Vi lascio il json:
 
